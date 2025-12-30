@@ -1,0 +1,11 @@
+.venv/
+cv2x_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
